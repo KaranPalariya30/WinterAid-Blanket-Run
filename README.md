@@ -5,6 +5,7 @@ Coordinating winter-relief supplies between **collection points**, **volunteers*
 Built for the WeMakeDevs **AWS Winter Hacks** (theme: *Blanket Run*).
 
 **Live demo:** https://winteraid.amplify.app (no account needed to browse)
+
 **Demo video:** https://youtu.be/USWJXp4nvb0
 
 ## The problem
